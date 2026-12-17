@@ -1,0 +1,11 @@
+jupyter
+lolviz
+coverage
+icontract
+crosshair
+beautifulsoup4
+graphviz
+pysnooper
+z3-solver
+pandas
+matplotlib
