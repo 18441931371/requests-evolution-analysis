@@ -1,0 +1,66 @@
+// Requests 贡献者协作图
+digraph contributors {
+	fontsize=10 rankdir=LR
+	"Nate Prewitt" [label="Nate Prewitt
+(352)" shape=box]
+	"Shivaram Lingamneni" [label="Shivaram Lingamneni
+(45)" shape=box]
+	"Thomas Grainger" [label="Thomas Grainger
+(18)" shape=box]
+	daftshady [label="daftshady
+(24)" shape=box]
+	schlamar [label="schlamar
+(16)" shape=box]
+	"Cory Benfield" [label="Cory Benfield
+(606)" shape=box]
+	"Ian Stapleton Cordasco" [label="Ian Stapleton Cordasco
+(104)" shape=box]
+	"David Pursehouse" [label="David Pursehouse
+(31)" shape=box]
+	"Idan Gazit" [label="Idan Gazit
+(18)" shape=box]
+	"dependabot[bot]" [label="dependabot[bot]
+(67)" shape=box]
+	"Jon Dufresne" [label="Jon Dufresne
+(18)" shape=box]
+	"Kenneth Reitz" [label="Kenneth Reitz
+(1930)" shape=box]
+	"Ian Cordasco" [label="Ian Cordasco
+(313)" shape=box]
+	"Braulio Valdivielso Martínez" [label="Braulio Valdivielso Martínez
+(43)" shape=box]
+	"Kevin Burke" [label="Kevin Burke
+(28)" shape=box]
+	"Nate Prewitt" -> "dependabot[bot]" [label=58 penwidth=5]
+	"Ian Stapleton Cordasco" -> "dependabot[bot]" [label=11 penwidth=3.2]
+	"Ian Stapleton Cordasco" -> "Nate Prewitt" [label=40 penwidth=5]
+	"Nate Prewitt" -> "Thomas Grainger" [label=3 penwidth=1.6]
+	"Kenneth Reitz" -> "Nate Prewitt" [label=18 penwidth=4.6]
+	"Jon Dufresne" -> "Nate Prewitt" [label=19 penwidth=4.800000000000001]
+	"Ian Stapleton Cordasco" -> "Kenneth Reitz" [label=5 penwidth=2.0]
+	"Ian Stapleton Cordasco" -> "Jon Dufresne" [label=5 penwidth=2.0]
+	"Jon Dufresne" -> "Kenneth Reitz" [label=2 penwidth=1.4]
+	"Cory Benfield" -> "Nate Prewitt" [label=48 penwidth=5]
+	"Cory Benfield" -> "Jon Dufresne" [label=3 penwidth=1.6]
+	"Cory Benfield" -> "Kenneth Reitz" [label=175 penwidth=5]
+	"Cory Benfield" -> "Ian Stapleton Cordasco" [label=3 penwidth=1.6]
+	"Ian Cordasco" -> "Kenneth Reitz" [label=104 penwidth=5]
+	"Cory Benfield" -> "Ian Cordasco" [label=125 penwidth=5]
+	"Cory Benfield" -> schlamar [label=5 penwidth=2.0]
+	"Kenneth Reitz" -> schlamar [label=3 penwidth=1.6]
+	"Cory Benfield" -> "Thomas Grainger" [label=8 penwidth=2.6]
+	"Ian Cordasco" -> "Nate Prewitt" [label=9 penwidth=2.8]
+	"Ian Cordasco" -> "Kevin Burke" [label=10 penwidth=3.0]
+	"Kenneth Reitz" -> "Kevin Burke" [label=9 penwidth=2.8]
+	"Braulio Valdivielso Martínez" -> "Kenneth Reitz" [label=2 penwidth=1.4]
+	"Braulio Valdivielso Martínez" -> "Ian Cordasco" [label=5 penwidth=2.0]
+	"Cory Benfield" -> "Kevin Burke" [label=3 penwidth=1.6]
+	"Braulio Valdivielso Martínez" -> "Cory Benfield" [label=2 penwidth=1.4]
+	"Cory Benfield" -> "David Pursehouse" [label=17 penwidth=4.4]
+	"David Pursehouse" -> "Ian Cordasco" [label=6 penwidth=2.2]
+	"Cory Benfield" -> daftshady [label=5 penwidth=2.0]
+	"Kenneth Reitz" -> daftshady [label=6 penwidth=2.2]
+	"David Pursehouse" -> "Kenneth Reitz" [label=7 penwidth=2.4000000000000004]
+	"Kenneth Reitz" -> "Shivaram Lingamneni" [label=29 penwidth=5]
+	"Idan Gazit" -> "Kenneth Reitz" [label=7 penwidth=2.4000000000000004]
+}
